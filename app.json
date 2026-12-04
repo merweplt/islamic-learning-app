@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "islamic-learning-app",
+    "name": "İSLAM",
     "slug": "islamic-learning-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -24,15 +24,47 @@
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router",
+      [
+        "expo-router",
+        {
+          "asyncRoutes": {
+            "web": false
+          }
+        }
+      ],
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#193f34",
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
-      ]
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Tecvid çalışırken yalnızca kendi isteğinle sesini kaydetmek için mikrofon izni gerekir.",
+          "recordAudioAndroid": true,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Kıble yönünü hesaplamak için konumuna yalnızca bu ekranı kullanırken erişilir."
+        }
+      ],
+      "expo-notifications",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Profil fotoğrafını seçmek için seçtiğin fotoğrafa erişilir.",
+          "cameraPermission": false,
+          "microphonePermission": "Tecvid çalışırken yalnızca kendi isteğinle sesini kaydetmek için mikrofon izni gerekir."
+        }
+      ],
+      "expo-secure-store",
+      "expo-asset"
     ],
     "experiments": {
       "typedRoutes": true,

@@ -1,0 +1,183 @@
+[
+  {
+    "id": "cocukluk",
+    "era": "Yaklaşık 570–578 · Mekke",
+    "category": "Mekke Dönemi",
+    "title": "Mekke’de başlayan hayat",
+    "sources": [
+      "Muhammed",
+      "Mekke",
+      "Abdülmuttalib bin Haşim",
+      "Halime",
+      "Kureyş",
+      "Ebû Tâlib",
+      "Fil Yılı",
+      "Ümmü Eymen"
+    ],
+    "question": "Bir çocuğun güvende hissetmesi için çevresindeki yetişkinler hangi sorumlulukları paylaşabilir?"
+  },
+  {
+    "id": "guven",
+    "era": "Gençlik–610 · Mekke",
+    "category": "Mekke Dönemi",
+    "title": "Güven, ticaret ve aile hayatı",
+    "sources": [
+      "Muhammed",
+      "Hatice bint Hüveylid",
+      "Ebû Tâlib"
+    ],
+    "question": "Güvenilir olmak, yalnızca doğru konuşmanın ötesinde hangi davranışları gerektirir?"
+  },
+  {
+    "id": "vahiy",
+    "era": "610 · Hira",
+    "category": "Mekke Dönemi",
+    "title": "Hira’da ilk vahiy",
+    "sources": [
+      "Muhammed",
+      "Hira Mağarası",
+      "Hatice bint Hüveylid"
+    ],
+    "question": "Sarsıcı veya yeni bir sorumlulukla karşılaşan birine nasıl destek olabilirsin?"
+  },
+  {
+    "id": "davet",
+    "era": "610–615 · Mekke",
+    "category": "Mekke Dönemi",
+    "title": "İlk Müslümanlar ve açık davet",
+    "sources": [
+      "Muhammed"
+    ],
+    "question": "Bir düşünceyi savunurken karşındaki insanın onurunu korumak için nelere dikkat edersin?"
+  },
+  {
+    "id": "habesistan",
+    "era": "615 ve sonrası · Habeşistan",
+    "category": "Mekke Dönemi",
+    "title": "Güvenli bir yurt arayışı",
+    "sources": [
+      "Muhammed"
+    ],
+    "question": "Yurdundan ayrılmak zorunda kalan birinin hangi ihtiyaçlarını önce fark etmek gerekir?"
+  },
+  {
+    "id": "boykot",
+    "era": "Yaklaşık 616–619 · Mekke",
+    "category": "Mekke Dönemi",
+    "title": "Boykot yılları ve dayanışma",
+    "sources": [
+      "Muhammed"
+    ],
+    "question": "Dışlanan bir kişiye destek olmak yalnızca sözle mi olur; hangi somut adımlar atılabilir?"
+  },
+  {
+    "id": "huzun",
+    "era": "Yaklaşık 619–620 · Mekke ve Tâif",
+    "category": "Mekke Dönemi",
+    "title": "Kayıplar ve yeni kapılar aramak",
+    "sources": [
+      "Hüzün Senesi",
+      "Muhammed"
+    ],
+    "question": "Zor bir dönemde birini dinlerken hemen öğüt vermek yerine nasıl yanında kalabilirsin?"
+  },
+  {
+    "id": "akabe",
+    "era": "621–622 · Akabe",
+    "category": "Mekke Dönemi",
+    "title": "Akabe’de verilen söz",
+    "sources": [
+      "Akabe Biatları",
+      "Muhammed"
+    ],
+    "question": "Birine destek sözü vermeden önce bu sözün sorumluluğunu nasıl değerlendirirsin?"
+  },
+  {
+    "id": "hicret",
+    "era": "622 · Mekke’den Medine’ye",
+    "category": "Hicret",
+    "title": "Medine’ye yolculuk",
+    "sources": [
+      "Hicret",
+      "Muhammed"
+    ],
+    "question": "Yeni bir yere gelen birinin hem güvenliğini hem de onurunu koruyarak nasıl yardımcı olabilirsin?"
+  },
+  {
+    "id": "medine",
+    "era": "622 ve sonrası · Medine",
+    "category": "Medine Dönemi",
+    "title": "Kardeşlik ve birlikte yaşama",
+    "sources": [
+      "Medine Sözleşmesi",
+      "Muhammed"
+    ],
+    "question": "Bir toplulukta dayanışmanın sürekli olabilmesi için hangi ortak sorumluluklar gerekir?"
+  },
+  {
+    "id": "bedir",
+    "era": "624 · Bedir",
+    "category": "Medine Dönemi",
+    "title": "Bedir: gerilimden karşılaşmaya",
+    "sources": [
+      "Bedir Muharebesi",
+      "Muhammed"
+    ],
+    "question": "Zor bir karar alırken şartları değerlendirmek ve başkalarına danışmak neden önemlidir?"
+  },
+  {
+    "id": "uhud",
+    "era": "625 · Uhud",
+    "category": "Medine Dönemi",
+    "title": "Uhud: kayıp ve sorumluluk",
+    "sources": [
+      "Uhud Muharebesi",
+      "Muhammed"
+    ],
+    "question": "Bir işte hata yapıldığında sorumluluğu paylaşmak ve birlikte toparlanmak nasıl mümkün olur?"
+  },
+  {
+    "id": "hendek",
+    "era": "627 · Medine",
+    "category": "Medine Dönemi",
+    "title": "Hendek: ortak emekle savunma",
+    "sources": [
+      "Hendek Muharebesi",
+      "Muhammed"
+    ],
+    "question": "Farklı deneyimleri olan insanların önerilerini dinlemek ortak bir soruna nasıl yeni çözüm getirebilir?"
+  },
+  {
+    "id": "hudeybiye",
+    "era": "628–629 · Hudeybiye ve Mekke",
+    "category": "Medine Dönemi",
+    "title": "Barışa açılan yol",
+    "sources": [
+      "Hudeybiye Antlaşması",
+      "Muhammed"
+    ],
+    "question": "Bir anlaşmanın değerini değerlendirirken yalnızca o günkü duygulara bakmak yeterli midir?"
+  },
+  {
+    "id": "fetih",
+    "era": "630–631 · Mekke, Medine ve çevresi",
+    "category": "Medine Dönemi",
+    "title": "Mekke’nin fethi ve son seferler",
+    "sources": [
+      "Mekke'nin Fethi",
+      "Muhammed"
+    ],
+    "question": "Güçlü konuma geçtiğinde geçmiş anlaşmazlıklara nasıl yaklaşmak istersin?"
+  },
+  {
+    "id": "veda",
+    "era": "632 · Hac ve Medine",
+    "category": "Medine Dönemi",
+    "title": "Vedâ haccı ve son günler",
+    "sources": [
+      "Veda Haccı",
+      "Muhammed"
+    ],
+    "question": "Bu hayat yolculuğundan günlük yaşamına taşımak istediğin sorumluluk hangisidir?"
+  }
+]

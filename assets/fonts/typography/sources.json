@@ -1,0 +1,61 @@
+{
+  "commit": "b7302afca702257988f2e49375530339e1d71336",
+  "fonts": [
+    {
+      "file": "Manrope_400Regular.ttf",
+      "weight": 400,
+      "source": "https://raw.githubusercontent.com/expo/google-fonts/b7302afca702257988f2e49375530339e1d71336/font-packages/manrope/400Regular/Manrope_400Regular.ttf",
+      "license": "SIL OFL 1.1",
+      "sha256": "6383bd9f81e56d61139884d8e42cb7b2146a11dde4efde55c8bff1e4c2c0bbe8",
+      "bytes": 96832
+    },
+    {
+      "file": "Manrope_500Medium.ttf",
+      "weight": 500,
+      "source": "https://raw.githubusercontent.com/expo/google-fonts/b7302afca702257988f2e49375530339e1d71336/font-packages/manrope/500Medium/Manrope_500Medium.ttf",
+      "license": "SIL OFL 1.1",
+      "sha256": "88d3f8ef004b53483a202772d09acaab17ca99dd41905d9b4ab07ac635632378",
+      "bytes": 96904
+    },
+    {
+      "file": "Manrope_600SemiBold.ttf",
+      "weight": 600,
+      "source": "https://raw.githubusercontent.com/expo/google-fonts/b7302afca702257988f2e49375530339e1d71336/font-packages/manrope/600SemiBold/Manrope_600SemiBold.ttf",
+      "license": "SIL OFL 1.1",
+      "sha256": "abbefa1f58c7355b663c19f29ffe4cd7fc8c93a9e5f8b68f08d1e9ba2bc4ba0d",
+      "bytes": 96936
+    },
+    {
+      "file": "Manrope_700Bold.ttf",
+      "weight": 700,
+      "source": "https://raw.githubusercontent.com/expo/google-fonts/b7302afca702257988f2e49375530339e1d71336/font-packages/manrope/700Bold/Manrope_700Bold.ttf",
+      "license": "SIL OFL 1.1",
+      "sha256": "4aed5d180a4f41ed21f07e678486f889bb40eb0ddf5f473769b6302f507d1e36",
+      "bytes": 96800
+    },
+    {
+      "file": "Lora_400Regular.ttf",
+      "weight": 400,
+      "source": "https://raw.githubusercontent.com/expo/google-fonts/b7302afca702257988f2e49375530339e1d71336/font-packages/lora/400Regular/Lora_400Regular.ttf",
+      "license": "SIL OFL 1.1",
+      "sha256": "7ed00e7c9cdf16ab7e2fd2361fe45d4f0b61263cd60aae398b27b7ee08108827",
+      "bytes": 133888
+    },
+    {
+      "file": "Lora_600SemiBold.ttf",
+      "weight": 600,
+      "source": "https://raw.githubusercontent.com/expo/google-fonts/b7302afca702257988f2e49375530339e1d71336/font-packages/lora/600SemiBold/Lora_600SemiBold.ttf",
+      "license": "SIL OFL 1.1",
+      "sha256": "be01a859620401d734e8ca062fb42fd5dbf533355c76f70c2a1d5435a9f3a7b7",
+      "bytes": 134352
+    },
+    {
+      "file": "Lora_700Bold.ttf",
+      "weight": 700,
+      "source": "https://raw.githubusercontent.com/expo/google-fonts/b7302afca702257988f2e49375530339e1d71336/font-packages/lora/700Bold/Lora_700Bold.ttf",
+      "license": "SIL OFL 1.1",
+      "sha256": "7d74015e950c2fb66519c7295b8155621d22200ae2ca2a4c6b43ce3c490cac87",
+      "bytes": 133828
+    }
+  ]
+}

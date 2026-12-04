@@ -1,0 +1,5 @@
+project_id = "islamic-learning-app"
+
+[functions.analytics-ingest]
+verify_jwt = true
+entrypoint = "./functions/analytics-ingest/index.mjs"

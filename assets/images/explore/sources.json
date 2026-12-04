@@ -1,0 +1,24 @@
+[
+  {
+    "id": "quran",
+    "page": "https://commons.wikimedia.org/wiki/File:Quran_karim_historical.jpg",
+    "author": "امیرحسین84",
+    "license": "CC BY-SA 4.0",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Quran_karim_historical.jpg",
+    "checkedAt": "2026-10-24",
+    "bundledBytes": 147996,
+    "sha256": "7155130f718b69e61948fc2a0ae453cb9e1db5a39d93befb6737f26449369467",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "id": "beads",
+    "page": "https://commons.wikimedia.org/wiki/File:Tasbih_or_prayer_beads.jpg",
+    "author": "Fauwaz Alhassan",
+    "license": "CC0 1.0",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Tasbih_or_prayer_beads.jpg",
+    "checkedAt": "2026-10-24",
+    "bundledBytes": 78533,
+    "sha256": "cfd17fb5f06ae392358ffbd688c7676e7419a19eb2d236cc04716e1ac72a0961",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "forest",
+    "page": "https://commons.wikimedia.org/wiki/File:Landscape_of_a_wild_forest.jpg",
+    "author": "SpessiG",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Landscape_of_a_wild_forest.jpg",
+    "checkedAt": "2026-10-25",
+    "sha256": "41b7f2c0c9330daa67c932a0a93eeb49f84624dce84bc5a4e02f762f22920f71",
+    "bytes": 402291,
+    "modification": "Resized to 1280px maximum, JPEG quality 88; display crop only."
+  },
+  {
+    "id": "sunset",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunset_over_the_Sea.jpg",
+    "author": "Deshna Subramanian",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Sunset_over_the_Sea.jpg",
+    "checkedAt": "2026-10-25",
+    "sha256": "49cae20440694b9b6c3b8e105e2f355cdb0daddbcba875de368bb73c1ad0c576",
+    "bytes": 61749,
+    "modification": "Resized to 1280px maximum, JPEG quality 88; display crop only."
+  },
+  {
+    "id": "sea",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunset_View_on_Sea.jpg",
+    "author": "Rifqi Ramadhan",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Sunset_View_on_Sea.jpg",
+    "checkedAt": "2026-10-25",
+    "sha256": "e792de852b87edae7745ecb2c3ae5702c2ac68fd79cafb0da053f90e679b7e0b",
+    "bytes": 133465,
+    "modification": "Resized to 1280px maximum, JPEG quality 88; display crop only."
+  },
+  {
+    "id": "desert",
+    "page": "https://commons.wikimedia.org/wiki/File:Dunes_in_the_desert.jpg",
+    "author": "Aleksandr Serebrennikov",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Dunes_in_the_desert.jpg",
+    "checkedAt": "2026-10-25",
+    "sha256": "d89737a29b5fa5f24474cefea07c997b29f3c49d88134175416f6d9315747477",
+    "bytes": 85678,
+    "modification": "Resized to 1280px maximum, JPEG quality 88; display crop only."
+  }
+]

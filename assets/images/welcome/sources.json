@@ -1,0 +1,30 @@
+[
+  {
+    "id": "kaaba",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaaba_at_night.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Kaaba_at_night.jpg",
+    "bundledBytes": 114631,
+    "sha256": "5e4500dddfdcda91059981a8a803e7c99e151131e510b6a161920225080206fe"
+  },
+  {
+    "id": "nabawi",
+    "page": "https://commons.wikimedia.org/wiki/File:Al-Masjid_an_Nabawi.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Al-Masjid_an_Nabawi.jpg",
+    "bundledBytes": 328939,
+    "sha256": "8ec95a29ff26284f0eb7610ff54e2f6225cb13afb9d4623d91b3fbc198a4af2c"
+  },
+  {
+    "id": "suleymaniye",
+    "page": "https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniye_cami_dron.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/S%C3%BCleymaniye_cami_dron.jpg",
+    "bundledBytes": 686211,
+    "sha256": "ff83254e0c74936531402ef6c643b560ad42f4c36365dfee224f38dd4e58ce6f"
+  },
+  {
+    "id": "aqsa",
+    "page": "https://commons.wikimedia.org/wiki/File:Al-Aqsa_Mosque_by_David_Shankbone.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Al-Aqsa_Mosque_by_David_Shankbone.jpg",
+    "bundledBytes": 516542,
+    "sha256": "058196c9946fa3ac4917f77ff0470fe1799da1f1214eef5e51b33132229508f7"
+  }
+]

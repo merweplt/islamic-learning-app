@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kullanım analitiği · İSLAM</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="masthead"><div class="shell masthead-inner"><strong>İSLAM</strong><span id="source">Analytics</span></div></header>
+  <main class="shell">
+    <header class="toolbar">
+      <div><h1>Kullanım analitiği</h1><p id="status" role="status">Veriler yükleniyor…</p></div>
+      <div class="controls"><label for="period">Dönem</label>
+        <select id="period"><option value="7">Son 7 gün</option><option value="30">Son 30 gün</option></select>
+        <button id="refresh" type="button">Yenile</button>
+      </div>
+    </header>
+    <dl class="metrics" aria-label="Aktif kurulum özetleri">
+      <div><dt>Bugün aktif</dt><dd id="dau">—</dd></div>
+      <div><dt>Son 7 gün aktif</dt><dd id="wau">—</dd></div>
+      <div><dt>Son 30 gün aktif</dt><dd id="mau">—</dd></div>
+    </dl>
+    <section class="panel trend"><h2>Günlük aktif kurulumlar</h2>
+      <div class="chart-frame"><canvas id="trend" role="img" aria-label="Günlük aktif kurulum grafiği"></canvas></div>
+    </section>
+    <div class="grid">
+      <section class="panel"><h2>En çok açılan ekranlar</h2><div id="screens" class="ranking">—</div></section>
+      <section class="panel"><h2>En çok açılan sureler</h2><div id="surahs" class="ranking">—</div></section>
+      <section class="panel"><h2>En çok açılan kurslar</h2><div id="courses" class="ranking">—</div></section>
+      <section class="panel"><h2>En çok açılan dersler</h2><div id="lessons" class="ranking">—</div></section>
+      <section class="panel"><h2>Ders hareketleri</h2><dl class="lesson-totals">
+        <div><dt>Başlatma</dt><dd id="started">—</dd></div>
+        <div><dt>İlk tamamlama</dt><dd id="completed">—</dd></div>
+      </dl></section>
+      <section class="panel"><h2>Uygulamaya geri dönüş</h2><div id="retention" class="ranking">—</div></section>
+    </div>
+  </main>
+</body>
+</html>

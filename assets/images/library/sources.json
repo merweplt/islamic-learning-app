@@ -1,0 +1,36 @@
+[
+  {
+    "id": "lantern",
+    "page": "https://commons.wikimedia.org/wiki/File:Lantern_in_badshahi_mosque.jpg",
+    "author": "Maheen zafar",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checkedAt": "2026-10-25",
+    "modification": "Resized to maximum 1000px; JPEG quality 88; cropped at display time",
+    "sha256": "881fec10f3bb93f9482e617fcddc9d57b1764a1cb3f5e4fd440746f0694bfa07",
+    "bundledBytes": 117399
+  },
+  {
+    "id": "window",
+    "page": "https://commons.wikimedia.org/wiki/File:The_lattice-style_window_of_the_mosque.jpg",
+    "author": "En Merker",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checkedAt": "2026-10-25",
+    "modification": "Resized to maximum 1000px; JPEG quality 88; cropped at display time",
+    "sha256": "d25449029e7867b7bee6f491d86bfdc42899e32d63b88dfef6bce322ccc60978",
+    "bundledBytes": 155699
+  },
+  {
+    "id": "ablution",
+    "page": "https://commons.wikimedia.org/wiki/File:Mens_ablution_Ilorin_mosque.jpg",
+    "author": "Adunni12",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Mens_ablution_Ilorin_mosque.jpg",
+    "checkedAt": "2026-10-25",
+    "modification": "Resized to maximum 1000px; JPEG quality 88; cropped at display time",
+    "sha256": "5dea4a68fbcab7584c709ac90cc0dac1311e431c2e26ff2e40b7a49e1cff9a95",
+    "bundledBytes": 115681
+  }
+]
