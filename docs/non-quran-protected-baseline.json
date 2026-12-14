@@ -1,0 +1,16 @@
+{
+  "src/components/quran-book-reader.tsx": "cfa24f11be149b65fd36d49eb394893d55c61365cea1ddd2f175cc42d8d84397",
+  "src/components/quran-font-picker.tsx": "a11180bd860c29b85604bbb832d264f57c2c0e75a97ed8a9a0858c5eee0edfa2",
+  "src/components/quran-reader.tsx": "ceb69ec6ed18c606b2787d988852b23f057d5cb9cdc5953d8ccce0da3ac07770",
+  "src/components/quran-screen.tsx": "7551e6499144b8fda67186b2beb4820a560e4bf2ee1ba630aeaee6d96c4be8bf",
+  "src/components/reader-background.tsx": "811dbf7c181cf0a55c978b23eae49a00e57cd0b53fe20eb5e2f6b3621f04b6db",
+  "src/constants/quran-fonts.ts": "fb8049614c917f7e3ac87bb045ecf26c51dc526d157f51c96804a43342015888",
+  "src/constants/surah-metadata.json": "4ee4db090fb9d32ed262d96953b3d3fcde6ebcdbb918f3f831cb966f505b5d92",
+  "src/constants/surah-titles.ts": "3b8a456e8f6e4e1015d4c404e4e3b3aff5762412f8742de3fc31d97aa2c6bb55",
+  "assets/fonts/amiri-quran/AmiriQuran-Regular.ttf": "e2a47644762d16bdfb6d33e0d8db8c6ff30beae84150ef5a705316bbd829455c",
+  "assets/fonts/amiri-quran/OFL.txt": "b32e3b24e2a943b8acbf6ab8d5499bfed737d5176091b7341a8c1e7fbcdeb0fa",
+  "assets/fonts/amiri-quran/README.md": "44046a9d8c1119316f1532b45cedc29f754f84f2ad90922bb9a4cf6445b26b26",
+  "assets/fonts/noto-naskh-arabic/NotoNaskhArabic-Regular.ttf": "c9a039ce48a477243c1eb7d561b13de115cfd651d8a83fa42e2f4d63c2e11b00",
+  "assets/fonts/noto-naskh-arabic/OFL.txt": "a7a5a25eb188bf1cd96982030d53e23c33485c69b1044a562254226857ee13af",
+  "assets/fonts/noto-naskh-arabic/README.md": "b8567810f7ac7b7ada621f06023ea66bd139b5a499d39bf1cd00d58f2630dcbf"
+}

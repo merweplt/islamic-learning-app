@@ -13,6 +13,7 @@ test('returning users keep the welcome until Start; timers do not bypass it or r
     '@/hooks/use-theme': { useAppTheme: () => ({ colors: { surface: '#FFFFFF' } }) },
     '@/hooks/use-welcome-session': { useWelcomeSession: () => session },
     './welcome-screen': { __esModule: true, default: Welcome },
+    './analytics-welcome-prompt': { __esModule: true, default: function AnalyticsWelcomePrompt() {} },
     react: { useState: () => [finished, value => { finished = value; }], useEffect: run => { if (firstRender) cleanups.push(run()); } },
     'react-native': { View: 'View', StyleSheet: { absoluteFill: { position: 'absolute' } } },
     'expo-splash-screen': { hideAsync: () => { hideCalls++; return Promise.resolve(); } },

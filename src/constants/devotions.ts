@@ -1,7 +1,7 @@
 import type { Devotion } from '@/types/devotions';
 
 // Arabic: selected, inspected invocations, not reconstructed from memory.
-// Rights, editorial method and individual references: /DUA_ZIKIR_KAYNAK_RAPORU.md.
+// Each entry carries its own source name, reference and original-text URL.
 type Seed = Pick<Devotion, 'id' | 'type' | 'title' | 'arabicText' | 'transliteration' | 'turkishMeaning' | 'description' | 'categories' | 'tags' | 'sourceName' | 'sourceReference' | 'originalTextSourceUrl'> & Partial<Pick<Devotion, 'recommendedRepetitions'>>;
 const seeds: Seed[] = [
   {

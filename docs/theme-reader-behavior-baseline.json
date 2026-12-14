@@ -1,0 +1,7 @@
+{
+  "src/components/quran-book-reader.tsx": "5f83aefa04ad6ccc3498284f16ee3fd4fcaa55bd06c13c0630cc1a1cb9d49352",
+  "src/components/quran-font-picker.tsx": "08c4b3ba84cec9d7d3025edc7a221341e866f687e5e6b71ee7ca7e48563c7eb3",
+  "src/components/quran-reader.tsx": "926fe75713846ce56923ec1fb9d559b798c728fd5c121cfea39254f1aa0eaab7",
+  "src/components/quran-screen.tsx": "50484c15800188273e9800fea3f4ac4ae75b59f1a0b7e96e04238a5538e35583",
+  "src/components/reader-background.tsx": "e7843651942c12bc23e5e8e2769a39ce9f5b55798cc76d65527209f24dc2f504"
+}

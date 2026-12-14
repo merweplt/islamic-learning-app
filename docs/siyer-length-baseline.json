@@ -1,0 +1,86 @@
+{
+  "date": "2026-10-22",
+  "wordCounting": "section headings and narrative, whitespace-delimited; excludes metadata, sources and reflection questions",
+  "chapters": [
+    {
+      "id": "cocukluk",
+      "title": "Mekke’de başlayan hayat",
+      "words": 517
+    },
+    {
+      "id": "guven",
+      "title": "Güven, ticaret ve aile hayatı",
+      "words": 484
+    },
+    {
+      "id": "vahiy",
+      "title": "Hira’da ilk vahiy",
+      "words": 203
+    },
+    {
+      "id": "davet",
+      "title": "İlk Müslümanlar ve açık davet",
+      "words": 197
+    },
+    {
+      "id": "habesistan",
+      "title": "Güvenli bir yurt arayışı",
+      "words": 193
+    },
+    {
+      "id": "boykot",
+      "title": "Boykot yılları ve dayanışma",
+      "words": 203
+    },
+    {
+      "id": "huzun",
+      "title": "Kayıplar ve yeni kapılar aramak",
+      "words": 197
+    },
+    {
+      "id": "akabe",
+      "title": "Akabe’de verilen söz",
+      "words": 197
+    },
+    {
+      "id": "hicret",
+      "title": "Medine’ye yolculuk",
+      "words": 197
+    },
+    {
+      "id": "medine",
+      "title": "Kardeşlik ve birlikte yaşama",
+      "words": 202
+    },
+    {
+      "id": "bedir",
+      "title": "Bedir: gerilimden karşılaşmaya",
+      "words": 198
+    },
+    {
+      "id": "uhud",
+      "title": "Uhud: kayıp ve sorumluluk",
+      "words": 189
+    },
+    {
+      "id": "hendek",
+      "title": "Hendek: ortak emekle savunma",
+      "words": 200
+    },
+    {
+      "id": "hudeybiye",
+      "title": "Barışa açılan yol",
+      "words": 202
+    },
+    {
+      "id": "fetih",
+      "title": "Mekke’ye dönüş",
+      "words": 194
+    },
+    {
+      "id": "veda",
+      "title": "Vedâ haccı ve son yıllar",
+      "words": 213
+    }
+  ]
+}

@@ -1,56 +1,107 @@
-# Welcome to your Expo app 👋
+# 🕌 Islamic Learning App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+İslam'ı adım adım öğrenmek isteyenler için geliştirilmiş, **Expo / React Native** tabanlı bir mobil öğrenme uygulaması. Kur'an okuma ve dinleme, namaz vakitleri, kıble, dualar, siyer ve kişisel bir öğrenme yolculuğunu tek bir uygulamada birleştirir. iOS, Android ve web'de çalışır.
 
-## Get started
+<p align="center">
+  <img src="docs/screenshots/today.png" width="200" alt="Bugün ekranı" />
+  <img src="docs/screenshots/library.png" width="200" alt="Kütüphane" />
+  <img src="docs/screenshots/quran-reader.png" width="200" alt="Kur'an okuyucu" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/devotions.png" width="200" alt="Dualar ve Zikirler" />
+  <img src="docs/screenshots/journey.png" width="200" alt="Yolculuğum" />
+  <img src="docs/screenshots/siyer.png" width="200" alt="Siyer-i Nebî" />
+</p>
 
-1. Install dependencies
+## ✨ Özellikler
 
-   ```bash
-   npm install
-   ```
+**📖 Kur'an**
+- 114 sure: Arapça metin, Diyanet Türkçe meali ve İngilizce çeviri
+- 604 sayfalık Mushaf düzeninde kitap okuyucu: Arapça, meal veya birlikte görünüm
+- Ayet ayet sesli dinleme, kâri seçimi, tekrar ve hız ayarı, kaldığın yerden devam
+- İki Arapça yazı stili (Noto Naskh Arabic / Amiri Quran) ve manzaralı tam ekran okuma modu
 
-2. Start the app
+**🕰 Günlük ibadet**
+- Şehre göre namaz vakitleri ve sonraki vakte geri sayım (doğrulanmış API yanıtlarıyla)
+- Cihaz pusulasıyla kıble yönü (konum saklanmaz)
+- İsteğe bağlı günlük tefekkür hatırlatması
 
-   ```bash
-   npx expo start
-   ```
+**📚 Öğrenme içeriği**
+- Dualar ve zikirler: kategoriler, anlamlar, ezber modu ve zikir sayacı
+- Siyer-i Nebî: 16 kronolojik bölüm, dönem filtreleri ve okuma ilerlemesi
+- Peygamber kıssaları, Elif-Bâ ve tecvid dersleri, Esmâ-ül Hüsnâ
+- Yeni başlayanlar için İslam'a ilk adım, namaz ve abdest rehberleri
 
-In the output, you'll find options to open the app in a
+**🌱 Kişisel yolculuk**
+- Favoriler, tefekkür defteri, şükür kavanozu ve aylık ilerleme özeti
+- İsteğe bağlı e-posta hesabı. Hesap açmadan da tüm uygulama kullanılabilir.
+- Türkçe / İngilizce arayüz, açık ve koyu tema, hareket azaltma desteği
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+**📊 Gizlilik odaklı analitik (pilot)**
+- Yalnızca kullanıcı onayıyla çalışan ve her an geri alınabilen (opt-in) kullanım analitiği
+- Supabase Edge Function ile veri alımı, RLS ile korunan özel şema
+- Sonuçlar için ayrı bir web paneli (`analytics-dashboard/`)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🛠 Teknolojiler
 
-## Get a fresh project
+| Alan | Teknoloji |
+|---|---|
+| Mobil / Web | Expo SDK 58, React Native 0.88, React 19, Expo Router (dosya tabanlı yönlendirme) |
+| Dil | TypeScript |
+| Backend | Supabase: Auth, PostgreSQL, Edge Functions, Row Level Security |
+| Yerel depolama | AsyncStorage, Expo SecureStore |
+| Cihaz API'leri | expo-audio, expo-location, expo-notifications, expo-image-picker |
+| Harici API'ler | Al Quran Cloud, AlAdhan (namaz vakitleri) |
+| Test | Node.js test runner (81 test) |
 
-When you're ready, run:
+## 📁 Proje Yapısı
 
-```bash
-npm run reset-project
+```
+islamic-learning-app/
+├── src/
+│   ├── app/                # Ekranlar (Expo Router): sekmeler, okuyucu, dualar, siyer...
+│   ├── components/         # Yeniden kullanılabilir arayüz bileşenleri
+│   ├── hooks/              # Ses, vakitler, tema, oturum gibi özel hook'lar
+│   ├── services/           # Kur'an, namaz vakitleri, yerel kayıt, analitik servisleri
+│   ├── constants/          # İçerik verileri ve tema
+│   └── types/
+├── supabase/
+│   ├── migrations/         # Veritabanı şeması (hesaplar, analitik)
+│   └── functions/          # analytics-ingest Edge Function
+├── analytics-dashboard/    # Analitik raporlama paneli (HTML/JS/SQL)
+├── scripts/                # Testler ve yardımcı betikler
+└── assets/                 # Görseller, fontlar
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 🚀 Kurulum
 
-### Other setup steps
+Gerekenler: Node.js 20+ ve npm.
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+```bash
+git clone https://github.com/merweplt/islamic-learning-app.git
+cd islamic-learning-app
+npm install
+npx expo start
+```
 
-## Learn more
+Açılan menüden Android emülatörü, iOS simülatörü, Expo Go veya web (`w`) seçilebilir.
 
-To learn more about developing your project with Expo, look at the following resources:
+**İsteğe bağlı hesap ve analitik özellikleri** için `.env.example` dosyasını `.env` olarak kopyalayıp kendi Supabase projenizin adresini ve publishable anahtarını girin. Bu değerler olmadan uygulama yerel modda tam çalışır.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### Testler ve kontroller
 
-## Join the community
+```bash
+npm test            # 81 birim testi
+npx tsc --noEmit    # tip kontrolü
+npm run lint        # ESLint
+```
 
-Join our community of developers creating universal apps.
+## 📜 İçerik Kaynakları ve Lisanslar
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- **Kur'an metni:** Tanzil Project (CC BY 3.0), Al Quran Cloud üzerinden değiştirilmeden gösterilir. Meal: Diyanet İşleri Başkanlığı.
+- **Siyer metinleri:** Vikipedi katkıcılarının açık metinlerinden uyarlanmıştır (CC BY-SA 4.0). Bölüm bazında kaynak sürümü `docs/siyer-source-manifest.json` dosyasındadır.
+- **Fotoğraflar:** Wikimedia Commons (CC0, CC BY, CC BY-SA). Fotoğrafçılar ve lisanslar uygulamadaki **Kaynaklar** ekranında listelenir.
+- **Fontlar:** Noto Naskh Arabic ve Amiri Quran (SIL Open Font License). Lisans dosyaları `assets/fonts/` altındadır.
+- Dua ve zikirlerin kısa Türkçe anlamları editoryal aktarımdır, uzman onayı taşımaz. Bu durum uygulama içinde de belirtilir.
+
+Kaynak kodu [MIT Lisansı](LICENSE) ile sunulmaktadır.

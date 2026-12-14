@@ -49,3 +49,21 @@ example
 
 # Isolated auth fixture build (not a deployable production configuration)
 dist-account-review/
+
+# Working notes and design exports (kept on disk, not published)
+DUA_ZIKIR_KAYNAK_RAPORU.md
+assets/designs/
+supabase/.branches/
+assets/images/gratitude/README.md
+assets/images/library/ethics-courtyard-v1.md
+assets/images/library/recommendations/README.md
+/docs/*
+!/docs/licenses/
+!/docs/siyer-content-license.md
+!/docs/siyer-source-manifest.json
+!/docs/screenshots/
+!/docs/history-stage1-baseline.json
+!/docs/non-quran-protected-baseline.json
+!/docs/siyer-length-baseline-v2.json
+!/docs/siyer-length-baseline.json
+!/docs/theme-reader-behavior-baseline.json
